@@ -596,16 +596,15 @@
     "WTB.L": "base",
     "XTB.WA": "fetch",
     "YAR.OL": "base",
-    "ZAB.WA": "base",
     "ZAL.DE": "base",
     "ZEAL.CO": "base",
     "ZEG.L": "base",
     "ZURN.SW": "base"
   },
   "summary": {
-    "expected": 601,
-    "covered": 601,
-    "base": 576,
+    "expected": 600,
+    "covered": 600,
+    "base": 575,
     "fetch": 25
   }
 }
